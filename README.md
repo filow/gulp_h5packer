@@ -1,3 +1,5 @@
+
+
 # gulp-h5packer
 
 移动H5页面打包工具
@@ -62,7 +64,7 @@
 设置完HTML后，在gulpfile.js中引用：
 ```js
 gulp.task('pack', function (){
-  var replacer = require('gulp-h5replacer');
+  var replacer = require('gulp-h5packer');
   gulp.src('./build/*/*.html')
     .pipe(replacer())
     .pipe(gulp.dest('./pack'));
